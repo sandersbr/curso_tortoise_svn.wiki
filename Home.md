@@ -2,6 +2,13 @@
 
 Este documento tem como objetivo orientar o básico necessário sobre a controle de versionamento com a ferramenta: TortoiseSVN
 
+Tópicos: 
+DOWNLOAD
+INSTALAÇÃO
+CONCEITO DE PROJETO E DE REPOSITORIO
+COMO CRIAR UM PROJETO
+COMO CRIAR UM REPOSITORIO
+ESTRUTURAR DIRETORIO DE PROJETOS DENTRO DO DIRETÓRIO DO REPOSITÓRIO
 
 ---
 # DOWNLOAD
