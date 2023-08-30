@@ -14,10 +14,11 @@ Este documento tem como objetivo orientar o básico necessário sobre a controle
 # DOWNLOAD
 
 Para realizar o download, sempre a melhor fonte é o site oficial ou proprietário da ferramenta. Fonte oficial: https://tortoisesvn.net/downloads.html
+- Utilizando o link acima você poderá baixar o arquivo TortoiseSVN-1.9.7.27907-x64-svn-1.9.7.msi ou sua versão superior. A depender apenas da data em que está fazendo o download.
 
 Como passar do tempo podem surgir novas versões do aplicativo e com isso algumas mudanças no leiaute e em funcionalidades. 
 Por questão de didática você poderá realizar o download da versão utilizada neste tutorial no seguinte link: https://sourceforge.net/projects/tortoisesvn/
-
+Utilizando o link acima você poderá baixar o arquivo TortoiseSVN-1.9.7.27907-x64-svn-1.9.7.msi ou qualquer outra versão disponível clicando na aba Files.
 
 ---
 # INSTALAÇÃO
