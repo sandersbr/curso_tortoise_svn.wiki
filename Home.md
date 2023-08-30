@@ -1,5 +1,7 @@
 # Welcome to the curso_svn wiki!
 
+![image](https://github.com/sandersbr/curso_tortoise_svn/assets/8373893/b837a741-b3b9-4ad4-a146-1b0a6860ea7f)
+
 Este documento tem como objetivo orientar o básico necessário sobre a controle de versionamento com a ferramenta: TortoiseSVN
 
 # Tópicos: 
@@ -14,11 +16,22 @@ Este documento tem como objetivo orientar o básico necessário sobre a controle
 # DOWNLOAD
 
 Para realizar o download, sempre a melhor fonte é o site oficial ou proprietário da ferramenta. Fonte oficial: https://tortoisesvn.net/downloads.html
-- Utilizando o link acima você poderá baixar o arquivo TortoiseSVN-1.9.7.27907-x64-svn-1.9.7.msi ou sua versão superior. A depender apenas da data em que está fazendo o download.
+Utilizando o link acima você poderá baixar o arquivo TortoiseSVN-1.9.7.27907-x64-svn-1.9.7.msi ou sua versão superior. A depender apenas da data em que está fazendo o download.
+
+![image](https://github.com/sandersbr/curso_tortoise_svn/assets/8373893/cb6cc07a-9b40-449e-bf2b-aa97d58090e6)
+
 
 Como passar do tempo podem surgir novas versões do aplicativo e com isso algumas mudanças no leiaute e em funcionalidades. 
 Por questão de didática você poderá realizar o download da versão utilizada neste tutorial no seguinte link: https://sourceforge.net/projects/tortoisesvn/
 Utilizando o link acima você poderá baixar o arquivo TortoiseSVN-1.9.7.27907-x64-svn-1.9.7.msi ou qualquer outra versão disponível clicando na aba Files.
+
+![image](https://github.com/sandersbr/curso_tortoise_svn/assets/8373893/5547fb4b-29b6-40aa-a066-919e04f35cb4)
+
+
+![image](https://github.com/sandersbr/curso_tortoise_svn/assets/8373893/cc071907-5593-41e9-93eb-50f21eb61c98)
+
+![image](https://github.com/sandersbr/curso_tortoise_svn/assets/8373893/ab3e58a7-9ac6-4f01-abf8-9c1a1bbd6bb1)
+
 
 ---
 # INSTALAÇÃO
