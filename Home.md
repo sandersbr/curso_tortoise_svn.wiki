@@ -2,19 +2,21 @@
 
 Este documento tem como objetivo orientar o básico necessário sobre a controle de versionamento com a ferramenta: TortoiseSVN
 
-Tópicos: 
-DOWNLOAD
-INSTALAÇÃO
-CONCEITO DE PROJETO E DE REPOSITORIO
-COMO CRIAR UM PROJETO
-COMO CRIAR UM REPOSITORIO
-ESTRUTURAR DIRETORIO DE PROJETOS DENTRO DO DIRETÓRIO DO REPOSITÓRIO
+# Tópicos: 
+* DOWNLOAD
+* INSTALAÇÃO
+* CONCEITO DE PROJETO E DE REPOSITORIO
+* COMO CRIAR UM PROJETO
+* COMO CRIAR UM REPOSITORIO
+* ESTRUTURAR DIRETORIO DE PROJETOS DENTRO DO DIRETÓRIO DO REPOSITÓRIO
 
 ---
 # DOWNLOAD
 
-https://tortoisesvn.net/downloads.html
-https://sourceforge.net/projects/tortoisesvn/
+Para realizar o download, sempre a melhor fonte é o site oficial ou proprietário da ferramenta. Fonte oficial: https://tortoisesvn.net/downloads.html
+
+Como passar do tempo podem surgir novas versões do aplicativo e com isso algumas mudanças no leiaute e em funcionalidades. 
+Por questão de didática você poderá realizar o download da versão utilizada neste tutorial no seguinte link: https://sourceforge.net/projects/tortoisesvn/
 
 
 ---
