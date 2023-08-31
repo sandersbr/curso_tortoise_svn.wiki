@@ -6,6 +6,8 @@ Este documento tem como objetivo orientar o básico necessário sobre a controle
 
 # Tópicos: 
 * DOWNLOAD
+  * MANUAL
+  * INSTALADOR
 * INSTALAÇÃO
 * CONCEITO DE PROJETO E DE REPOSITORIO
 * COMO CRIAR UM PROJETO
@@ -14,6 +16,17 @@ Este documento tem como objetivo orientar o básico necessário sobre a controle
 
 ---
 # DOWNLOAD
+
+### MANUAL
+
+WEBSITE: https://tortoisesvn.net/support.html
+
+LINK (Portuguese, Brazil, TortoiseSVN) PDF: https://sourceforge.net/projects/tortoisesvn/files/1.14.5/Documentation/TortoiseSVN-1.14.5-pt_BR.pdf/
+
+LINK (Portuguese, Brazil, TortoiseSVN) HTML: https://tortoisesvn.net/docs/release/TortoiseSVN_pt_BR/index.html
+
+
+### INSTALADOR
 
 Para realizar o download, sempre a melhor fonte é o site oficial ou proprietário da ferramenta. Fonte oficial: https://tortoisesvn.net/downloads.html
 Utilizando o link acima você poderá baixar o arquivo TortoiseSVN-1.9.7.27907-x64-svn-1.9.7.msi ou sua versão superior. A depender apenas da data em que está fazendo o download.
@@ -36,43 +49,63 @@ Utilizando o link acima você poderá baixar o arquivo TortoiseSVN-1.9.7.27907-x
 ---
 # INSTALAÇÃO
 
-TortoiseSVN.exe
-executar
-Janela Setup
- tela 1: Welcome to the TortoiseSVN ... Setup Wizard
+Localize o TortoiseSVN.exe
+
+Execute o TortoiseSVN.exe
+
+Será exibida a Janela Setup
+
+tela 1: Welcome to the TortoiseSVN ... Setup Wizard
+
          [Next]
 
- tela 2: License Agrrement
+tela 2: License Agrrement
+
          (*) I accept the terms in the License Agreement
+
          [Next]
 
- tela 3: Custom Setup
+tela 3: Custom Setup
+
          Será criado diretoriório em C:\Arquivos de programas\TortoiseSVN
+
          Ou escolha outro caminho clicando em [Browse]
+
          [Next]
 
- tela 4: Ready to Install
+tela 4: Ready to Install
+
          [Install]
 
- tela 5: Installing TortoiseSVN
+tela 5: Installing TortoiseSVN
+
          Status ...
+
          Aguarde 
+
          []
 
- tela 6: Completing the TortoiseSVN ... Setup Wizard
+tela 6: Completing the TortoiseSVN ... Setup Wizard
+
          Click the Finish button to exit the Setup Wizard.
+
          [Finish]
 
- tela 7: Installer Information
+tela 7: Installer Information
+
          You must restar your system for the configuration changes ade to TortoiseSVN to take effect.
+
          Você deve reiniciar seu sistema operacional para que as alterações de configuração feitas no TortoiseSVN tenham efeito.
+
          [Yes]
 
- Em uma área vazia clique com o botão direito do mouse 
- e veja se na caixa de contexto está sendo exibida as opções:
+Em uma área vazia clique com o botão direito do mouse 
 
- SVN Checkout
- TortoiseSVN
+e veja se na caixa de contexto está sendo exibida as opções:
+
+- SVN Checkout
+
+- TortoiseSVN
 
 
 ---
