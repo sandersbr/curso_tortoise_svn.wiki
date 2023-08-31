@@ -17,7 +17,7 @@ Este documento tem como objetivo orientar o básico necessário sobre a controle
 ---
 # DOWNLOAD
 
-### MANUAL
+### DOWNLOAD - MANUAL
 
 WEBSITE: https://tortoisesvn.net/support.html
 
@@ -26,7 +26,7 @@ LINK (Portuguese, Brazil, TortoiseSVN) PDF: https://sourceforge.net/projects/tor
 LINK (Portuguese, Brazil, TortoiseSVN) HTML: https://tortoisesvn.net/docs/release/TortoiseSVN_pt_BR/index.html
 
 
-### INSTALADOR
+### DOWNLOAD - INSTALADOR
 
 Para realizar o download, sempre a melhor fonte é o site oficial ou proprietário da ferramenta. Fonte oficial: https://tortoisesvn.net/downloads.html
 Utilizando o link acima você poderá baixar o arquivo TortoiseSVN-1.9.7.27907-x64-svn-1.9.7.msi ou sua versão superior. A depender apenas da data em que está fazendo o download.
@@ -109,7 +109,7 @@ e veja se na caixa de contexto está sendo exibida as opções:
 
 
 ---
-# CONCEITO DE PROJETO E DE REPOSITORIO
+# CONCEITO DE PROJETO E DE REPOSITÓRIO
 
 --
 # COMO CRIAR UM PROJETO
@@ -121,74 +121,125 @@ Neste momento vamos criar um diretório contendo um projeto de exemplo
  crie um arquivo index.html contendo a estrutura básica do html
 
 --
-# COMO CRIAR UM REPOSITORIO
+# COMO CRIAR UM REPOSITÓRIO
 Neste momento vamos criar um diretório e definir como sendo um repositório
 
  crie uma pasta
- nomeie de repositorio
+
+ nomeie de repositório
+
  abra a pasta
+
  clique com o botão direito do mouse em uma área vazia de dentro da pasta
+
  será exibido o menu de contexto
+
  selecione: TortoiseSVN > Create repository here
  
  será exibida a janela: Repository created
+
  neste momento 
+
  The repository was successfully created.
+
  Do you want to create the default folder structure (trunk/branhes/tags) now?
+
  O repositório foi criado com sucesso. Deseja criar a estrutura de pastas padrão (tronco/ramos/etiqueta) agora?
 
  Dica: 
+
  se deseja controlar apenas 1 projeto ou deseja apenas estudar clique em [Create folder structure]
+
  se deseja controlar mais de 1 projeto ou apanhar nosso tutorial clique em [Start Repobrowser] 
 
 ---
 # ESTRUTURAR DIRETORIO DE PROJETOS DENTRO DO DIRETÓRIO DO REPOSITÓRIO
 
 Neste momento com a janela aberta do RepoBrowser, é exibida URL da pasta atual
+
 clique com o botão direito do mouse na pasta exibida 
+
 será exibido o menu de contexto exibindo 6 blocos
 
   01 -----
+
      Show log
+
      Export...
+
      Check out...
+
      Refresh
+
   02 -----
+
      Create folder...
+
      Add file...
+
      Add folder
+
   03 -----
+
      Add to Bookmarks
+
      Copy to clipboard > Urls
+
      Copy to clipboard > Filenames
+
      Copy to working copy...
+
      Copy to...
+
   04 -----
+
      Show properties
+
      Show revision properties
+
   05 -----
+
      Mark for comparison
+
   06 -----
+
      Update item to revision
+
      Create shortcut
+
 ...
 
 A partir daqui vamos criar 3 pastas. Cada uma para armazenar diferentes projetos 
 
 Então clique em "Create folder..."
+
 será exibida janela "Create folder..."
+
 no campo New name informe/digite Projeto01
+
 pressione o botão [OK]
+
+
 
 será exibida janela "Enter Log Message"
+
 caso deseje, é opcional, deixar uma mensagem no log sobre o que está sendo feito neste momento. Exemplo: 
+
 Foi criado diretório Projeto01
+
 pressione o botão [OK]
 
+
+
 O diretório foi criado e será exibido na parte direita da tela "Repository Browser"
+
 Repita os passos anteriores para criar os diretórios Projeto02 e Projeto03
 
+
+
 clique com o botão direito do mouse na pasta Projeto01 e repita os passos acima para criar a pasta trunk
+
+
 
 
  
